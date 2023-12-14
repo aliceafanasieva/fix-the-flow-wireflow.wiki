@@ -11,3 +11,10 @@ User story:
 
 
 <img width="916" alt="image" src="https://github.com/aliceafanasieva/fix-the-flow-wireflow/assets/66431299/9fb537d8-7cb1-4b6a-8ed3-d35aeff1888e">
+
+
+**Checkpoint 1.5.2**  
+Beantwoord deze vragen in Portflow voor Lerend vermogen 1.5.2 :  
+Wat heb je gemaakt?  
+Wat was je aanpak voor het leren van een nieuwe techniek (JS)?  
+
