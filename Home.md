@@ -8,3 +8,6 @@ User story:
 
 <img width="996" alt="image" src="https://github.com/aliceafanasieva/fix-the-flow-wireflow/assets/66431299/cd1e9de6-cead-4a7c-aaf5-d448d58b6a0e">
 
+
+
+<img width="916" alt="image" src="https://github.com/aliceafanasieva/fix-the-flow-wireflow/assets/66431299/9fb537d8-7cb1-4b6a-8ed3-d35aeff1888e">
