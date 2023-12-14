@@ -17,4 +17,6 @@ User story:
 Beantwoord deze vragen in Portflow voor Lerend vermogen 1.5.2 :  
 Wat heb je gemaakt?  
 Wat was je aanpak voor het leren van een nieuwe techniek (JS)?  
+  
+<img width="916" alt="image" src="https://github.com/aliceafanasieva/fix-the-flow-wireflow/assets/66431299/a4ac1443-6ccf-4e4d-94b3-29c10f49da4d">
 
