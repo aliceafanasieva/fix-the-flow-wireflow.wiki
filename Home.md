@@ -20,3 +20,6 @@ Wat was je aanpak voor het leren van een nieuwe techniek (JS)?
   
 <img width="916" alt="image" src="https://github.com/aliceafanasieva/fix-the-flow-wireflow/assets/66431299/a4ac1443-6ccf-4e4d-94b3-29c10f49da4d">
 
+
+<img width="950" alt="image" src="https://github.com/aliceafanasieva/fix-the-flow-wireflow/assets/66431299/6c1ac259-d4b3-4075-929e-b7422386bbbc">
+
